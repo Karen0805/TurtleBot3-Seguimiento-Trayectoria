@@ -1,4 +1,4 @@
-Responsable: Emily
+Responsable: Karen
 
 Planteamiento del problema y contexto de aplicación.
 

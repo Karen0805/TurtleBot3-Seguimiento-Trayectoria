@@ -1,1 +1,1 @@
-Encargado Jorge Jijon
+Responsable Jorge 
